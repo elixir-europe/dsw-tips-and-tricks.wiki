@@ -1,0 +1,1 @@
+This page explain how to setup a document template to provide MS Word output.
