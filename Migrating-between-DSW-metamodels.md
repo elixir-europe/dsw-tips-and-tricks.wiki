@@ -7,6 +7,7 @@ Some migrations are handled on a DB level.
 
 If you have to migrate your document template, you can check out the diff in the schemas in the git repository (or also in the changelog) and change your template accordingly.
 If you do not use any of the affected paths in your template you usually can just increment the version.
+Example: `ctx.questionnaireReplies` is now `ctx.questionnaire.replies`
 
 If you are using a fork of the DSW root knowledge model you can apply these changes by updating you KM.
 
